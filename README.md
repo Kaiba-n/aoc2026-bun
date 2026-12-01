@@ -1,23 +1,20 @@
-# aoc2026-bun
+# Advent of Code 2026 — TypeScript (Bun)
 
-To install dependencies:
+My solutions to [Advent of Code 2026](https://adventofcode.com/2026), written in TypeScript and run with [Bun](https://bun.sh).
+Rust versions: [aoc2026-rust](https://github.com/Kaiba-n/aoc2026-rust)
 
-```bash
-bun install
-```
+## Running
 
-To run:
-
-```bash
-bun run index.ts
-```
-
-To type check:
+Put your puzzle input in `inputs/dayXX.txt`, then:
 
 ```bash
-bun check
+bun day01.ts
 ```
 
-Run `bun fmt` to format the code.
+Puzzle inputs aren't included in this repo, per Advent of Code's request.
 
-This project was created using `bun init` in bun v1.4.5. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
+## Progress
+
+| Day | Part 1 | Part 2 |
+|-----|--------|--------|
+| 01  | ⭐     | ⭐     |
