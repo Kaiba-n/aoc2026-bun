@@ -19,3 +19,4 @@ Puzzle inputs aren't included in this repo, per Advent of Code's request.
 |-----|--------|--------|
 | 01  | ⭐     | ⭐     |
 | 02 | ⭐ | ⭐ |
+| 03 | ⭐ | ⭐ |
