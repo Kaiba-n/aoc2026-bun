@@ -33,7 +33,7 @@ function part1(input: string): number {
 }
 
 function part2(input: string): number {
-  const chars = [...input.replace(/\s/g, "")]; // remove all whitespace, including newlines
+  const chars = [...input.replace(/\s/g, "")];
   return minInstructions(chars);
 }
 
